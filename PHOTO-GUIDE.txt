@@ -1,0 +1,196 @@
+═══════════════════════════════════════════════════════════════
+           JYOTII CONSTRUCTIONS - PHOTO PLACEMENT GUIDE
+═══════════════════════════════════════════════════════════════
+
+QUICK START:
+1. Create a folder named "images" in the same location as index.html
+2. Add your photos to the "images" folder
+3. Follow the instructions below to update the image paths
+
+═══════════════════════════════════════════════════════════════
+
+📁 STEP 1: CREATE IMAGES FOLDER
+─────────────────────────────────────────────────────────────
+
+In the jyotii-constructions folder, create a new folder called "images"
+
+Your folder structure should look like:
+jyotii-constructions/
+  ├── index.html
+  ├── styles.css
+  ├── script.js
+  ├── README.md
+  └── images/          ← Create this folder
+      ├── hero-bg.jpg
+      ├── about.jpg
+      ├── project1.jpg
+      └── etc...
+
+═══════════════════════════════════════════════════════════════
+
+📸 STEP 2: PREPARE YOUR PHOTOS
+─────────────────────────────────────────────────────────────
+
+Recommended image sizes:
+
+1. HERO/BANNER IMAGE (Main page background)
+   - Size: 1920 x 1080 pixels
+   - Format: JPG
+   - Name suggestion: hero-bg.jpg
+
+2. ABOUT SECTION IMAGE
+   - Size: 800 x 600 pixels
+   - Format: JPG
+   - Name suggestion: about-company.jpg
+
+3. PROJECT IMAGES (6 images for gallery)
+   - Size: 800 x 600 pixels
+   - Format: JPG
+   - Name suggestions:
+     * project1-villa.jpg
+     * project2-interior.jpg
+     * project3-office.jpg
+     * project4-corporate.jpg
+     * project5-home.jpg
+     * project6-living.jpg
+
+═══════════════════════════════════════════════════════════════
+
+🔧 STEP 3: UPDATE IMAGE PATHS IN index.html
+─────────────────────────────────────────────────────────────
+
+Open index.html with Notepad or any text editor, then:
+
+1. HERO BACKGROUND IMAGE:
+   Find: .hero { (around line 32 in the <style> section if inline, or in styles.css)
+   
+   In styles.css, find line with:
+   background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+               url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1600')
+   
+   Replace with:
+   background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+               url('images/hero-bg.jpg')
+
+2. ABOUT SECTION IMAGE:
+   Find: <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800"
+   
+   Replace with:
+   <img src="images/about-company.jpg" alt="Jyotii Constructions">
+
+3. PROJECT IMAGES (Do this for all 6 project cards):
+   
+   PROJECT 1:
+   Find: <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600"
+   Replace with: <img src="images/project1-villa.jpg" alt="Modern Villa">
+
+   PROJECT 2:
+   Find: <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600"
+   Replace with: <img src="images/project2-interior.jpg" alt="Interior Design">
+
+   PROJECT 3:
+   Find: <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600"
+   Replace with: <img src="images/project3-office.jpg" alt="Office Complex">
+
+   PROJECT 4:
+   Find: <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600"
+   Replace with: <img src="images/project4-corporate.jpg" alt="Corporate Office">
+
+   PROJECT 5:
+   Find: <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600"
+   Replace with: <img src="images/project5-home.jpg" alt="Family Home">
+
+   PROJECT 6:
+   Find: <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=600"
+   Replace with: <img src="images/project6-living.jpg" alt="Living Room">
+
+═══════════════════════════════════════════════════════════════
+
+💡 TIPS FOR BEST RESULTS
+─────────────────────────────────────────────────────────────
+
+✓ Use high-quality images (not blurry)
+✓ Compress large images before uploading (use tinypng.com)
+✓ Keep file names simple (no spaces, use hyphens)
+✓ Use JPG for photos, PNG for logos
+✓ Make sure images are horizontal/landscape orientation
+✓ Test the website after adding each image
+✓ Keep original photos as backup
+
+═══════════════════════════════════════════════════════════════
+
+🔍 HOW TO FIND THE CODE IN index.html
+─────────────────────────────────────────────────────────────
+
+Method 1 (Easy):
+- Press Ctrl + F in Notepad
+- Search for "images.unsplash.com"
+- Replace each occurrence with your image path
+
+Method 2 (Line Numbers):
+The project images are around these lines in index.html:
+- Project 1: Around line 220
+- Project 2: Around line 230
+- Project 3: Around line 240
+- Project 4: Around line 250
+- Project 5: Around line 260
+- Project 6: Around line 270
+
+═══════════════════════════════════════════════════════════════
+
+📞 UPDATE CONTACT INFORMATION
+─────────────────────────────────────────────────────────────
+
+While editing index.html, also update:
+
+1. ADDRESS (around line 380):
+   <p>Your Address Here<br>City, State - PIN Code</p>
+
+2. PHONE NUMBERS (around line 388):
+   <p>+91 XXXXX XXXXX<br>+91 XXXXX XXXXX</p>
+
+3. EMAIL (around line 396):
+   <p>info@jyotiiconstructions.com<br>contact@jyotiiconstructions.com</p>
+
+═══════════════════════════════════════════════════════════════
+
+✅ CHECKLIST
+─────────────────────────────────────────────────────────────
+
+□ Created "images" folder
+□ Added all photos to images folder
+□ Updated hero background image
+□ Updated about section image
+□ Updated all 6 project images
+□ Updated contact information (address, phone, email)
+□ Saved index.html file
+□ Opened index.html in browser to test
+□ All images showing correctly
+
+═══════════════════════════════════════════════════════════════
+
+🌐 TESTING YOUR WEBSITE
+─────────────────────────────────────────────────────────────
+
+1. Save all changes to index.html
+2. Double-click index.html to open in browser
+3. Scroll through entire website
+4. Check all images are showing
+5. Test navigation menu
+6. Try the contact form
+7. Test on mobile (press F12 in Chrome, click phone icon)
+
+═══════════════════════════════════════════════════════════════
+
+If images are not showing:
+- Check spelling of file names (case-sensitive on some servers)
+- Make sure images are in the "images" folder
+- Verify image file formats (jpg, jpeg, png)
+- Try refreshing the page (Ctrl + F5)
+
+═══════════════════════════════════════════════════════════════
+
+For more detailed instructions, see README.md
+
+Last Updated: October 2025
+
